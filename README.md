@@ -8,7 +8,7 @@
 
 Get the latest official installers from **[GitHub Releases](https://github.com/brocodedigital/Game-Over/releases/latest)**:
 
-- **Windows PC Installer:** [`Game_Over_Setup.exe`](https://github.com/brocodedigital/Game-Over/releases/latest/download/Game_Over_Setup.exe) *(Windows 10/11 64-bit; automatically installs ViGEmBus if missing)*
+- **Windows PC Installer:** [`GameOver-Setup.exe`](https://github.com/brocodedigital/Game-Over/releases/latest/download/GameOver-Setup.exe) *(Windows 10/11 64-bit; automatically installs ViGEmBus if missing)*
 - **Android App APK:** [`GameOver.apk`](https://github.com/brocodedigital/Game-Over/releases/latest/download/GameOver.apk) *(Android 7.0+; also bundled with the PC installer at `{app}\Android\GameOver.apk`)*
 
 > **No APK install needed for quick testing:** Game Over also includes a built-in browser controller (`http://<PC-IP>:47080`) accessible from any device on the same network.
@@ -17,7 +17,7 @@ Get the latest official installers from **[GitHub Releases](https://github.com/b
 
 ## Requirements
 
-- **PC:** Windows 10 or Windows 11 (64-bit) + **ViGEmBus** virtual controller driver *(automatically detected and installed by `Game_Over_Setup.exe`)*
+- **PC:** Windows 10 or Windows 11 (64-bit) + **ViGEmBus** virtual controller driver *(automatically detected and installed by `GameOver-Setup.exe`)*
 - **Phone:** Android 7.0 or newer with **`GameOver.apk`** installed *(or a modern mobile browser for web fallback)*
 - **Connection:** Same Wi-Fi network, **Windows Mobile Hotspot** *(works offline with no internet required)*, Android Hotspot, or **Android USB tethering**
 
@@ -25,7 +25,7 @@ Get the latest official installers from **[GitHub Releases](https://github.com/b
 
 ## Quick Start
 
-1. **Install on PC:** Download and run [`Game_Over_Setup.exe`](https://github.com/brocodedigital/Game-Over/releases/latest/download/Game_Over_Setup.exe). Setup installs **Game Over**, configures the **ViGEmBus** driver if needed, and bundles `GameOver.apk` under `{app}\Android\GameOver.apk`.
+1. **Install on PC:** Download and run [`GameOver-Setup.exe`](https://github.com/brocodedigital/Game-Over/releases/latest/download/GameOver-Setup.exe). Setup installs **Game Over**, configures the **ViGEmBus** driver if needed, and bundles `GameOver.apk` under `{app}\Android\GameOver.apk`.
 2. **Install on Android:** Download [`GameOver.apk`](https://github.com/brocodedigital/Game-Over/releases/latest/download/GameOver.apk) directly to your phone—or copy `{app}\Android\GameOver.apk` from your PC—and install it *(allow "Install unknown apps" if prompted)*.
 3. **Start the PC Receiver:** Launch **Game Over** on Windows and click **START RECEIVER** *(starts off by default for security)*.
 4. **Connect Your Phone:**
@@ -82,7 +82,7 @@ Get the latest official installers from **[GitHub Releases](https://github.com/b
 - **Offline Mobile Hotspot (no internet):**
   - Turn on **Mobile Hotspot** in Windows Settings and connect your phone to it—no internet connection is required. Game Over automatically binds to hotspot and tether network interfaces so cellular data does not hijack local discovery.
 - **`ViGEmBus` error or missing driver:**
-  - Re-run `Game_Over_Setup.exe` to repair the driver, or install [ViGEmBus v1.22.0](https://github.com/nefarius/ViGEmBus/releases/tag/v1.22.0) and restart **Game Over**.
+  - Re-run `GameOver-Setup.exe` to repair the driver, or install [ViGEmBus v1.22.0](https://github.com/nefarius/ViGEmBus/releases/tag/v1.22.0) and restart **Game Over**.
 
 ---
 
