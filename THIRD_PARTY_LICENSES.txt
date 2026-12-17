@@ -1,0 +1,136 @@
+========================================================================
+  GAME OVER - THIRD-PARTY LICENSES & TRADEMARK NOTICES
+========================================================================
+
+1. TRADEMARK & NON-AFFILIATION DISCLAIMER
+------------------------------------------------------------------------
+"Xbox", "Xbox 360", and "Windows" are trademarks of Microsoft Corporation.
+"PlayStation" and "DualShock" are trademarks of Sony Interactive
+Entertainment Inc. "Steam" is a trademark of Valve Corporation.
+"Android" is a trademark of Google LLC.
+
+Game Over is an independent utility and is NOT affiliated with,
+sponsored by, or endorsed by Microsoft Corporation, Sony Interactive
+Entertainment Inc., Valve Corporation, Google LLC, or Nefarius Software
+Solutions e.U. All controller protocol names are used solely to describe
+input emulation compatibility.
+
+
+2. ViGEmBus Kernel Driver (BSD-3-Clause License)
+------------------------------------------------------------------------
+Component: ViGEmBus v1.22.0 driver installer
+Source:    https://github.com/nefarius/ViGEmBus
+Copyright (c) Nefarius Software Solutions e.U. and Contributors.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+1. Redistributions of source code must retain the above copyright notice,
+   this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright
+   notice, this list of conditions and the following disclaimer in the
+   documentation and/or other materials provided with the distribution.
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS
+IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO,
+THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR
+CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+
+3. ViGEmClient Library (MIT License)
+------------------------------------------------------------------------
+Component: ViGEmClient.dll
+Source:    https://github.com/nefarius/ViGEmClient
+Copyright (c) 2017-2020 Nefarius Software Solutions e.U.
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be included
+in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+4. vgamepad Python Bindings (MIT License)
+------------------------------------------------------------------------
+Source: https://github.com/yannbouteiller/vgamepad
+Copyright (c) 2021 Yann Bouteiller
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be included
+in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+5. Pillow & Bundled Imaging / Font Libraries
+------------------------------------------------------------------------
+Pillow (MIT-CMU License):
+  Copyright (c) 1997-2011 by Secret Labs AB
+  Copyright (c) 1995-2011 by Fredrik Lundh and contributors
+  Copyright (c) 2010 by Jeffrey 'Alex' Clark and contributors
+
+FreeType (The FreeType License - FTL):
+  Portions of this software are copyright (c) The FreeType Project
+  (www.freetype.org). All rights reserved.
+
+Bundled Pillow C extensions also incorporate permissive open-source
+components: brotli (MIT), HarfBuzz (Old MIT), Little CMS / lcms2 (MIT),
+libavif (BSD-2-Clause), libjpeg-turbo (IJG / BSD-3-Clause / zlib),
+libpng (libpng License), libwebp (BSD-3-Clause), OpenJPEG (BSD-2-Clause),
+libtiff (libtiff License), xz (0BSD / Public Domain), zlib-ng (zlib).
+
+
+6. Python Runtime, Tcl/Tk, OpenSSL & PyInstaller
+------------------------------------------------------------------------
+- Python 3.11 (python311.dll):
+  Python Software Foundation License Version 2 (PSF-2.0).
+- Tcl/Tk (tcl86t.dll, tk86t.dll):
+  Tcl/Tk License (BSD-style, Regents of the University of California,
+  Sun Microsystems, Scriptics, and contributors; see _tk_data\license.terms).
+- OpenSSL 3 (libcrypto-3.dll, libssl-3.dll):
+  Apache License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+- PyInstaller Bootloader & Runtime Hooks:
+  GNU General Public License v2 or later with Bootloader Exception
+  (permitting distribution of combined executables without GPL restriction);
+  runtime hooks under Apache License, Version 2.0.
+- Inno Setup 6:
+  Copyright (c) 1997-2026 Jordan Russell; Portions Copyright (c) 2000-2026
+  Martijn Laan. Distributed under the Inno Setup License.
+========================================================================
